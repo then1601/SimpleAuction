@@ -5,7 +5,7 @@ public class ServerMain {
         AuctionServer server = new AuctionServer(5555);
         server.listen();
 
-        Thread.sleep(60000);
+        Thread.sleep(120000);
         server.endAuction();
     }
 }
